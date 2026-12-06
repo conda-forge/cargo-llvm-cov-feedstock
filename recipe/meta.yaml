@@ -1,4 +1,4 @@
-{% set version = "0.9.3" %}
+{% set version = "0.9.4" %}
 
 package:
   name: cargo-llvm-cov
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/taiki-e/cargo-llvm-cov/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 24bb8233d8b46b16cb45b89e99373cf724bd02137b84b3249a8ad93824c30cd8
+  sha256: 2aa315324c7722ca953bff413607b5ba2514a90e9c3ff7173e6769ac7c6d74c6
 
 build:
   number: 0
